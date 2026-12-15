@@ -37,7 +37,7 @@ Port Solace is a neon, rain-soaked coastal city where everyone important is on t
 
 ## Season 2 plan (the next run writes the first unwritten episode, then ticks it off)
 - [x] S2 Ep1 **Homecoming.** Three months later. A postcard reaches them out of town: a photo of NR 0214, "You still have something of mine." Same words as the 3:02 text. They drive back to Port Solace.
-- [ ] S2 Ep2 **Acquitted.** Judge Okafor clears Holloway of everything in one morning. He walks out smiling and looks straight at the camera.
+- [x] S2 Ep2 **Acquitted.** Judge Okafor clears Holloway of everything in one morning. He walks out smiling and looks straight at the camera.
 - [ ] S2 Ep3 **The Harbour Master.** Ships coming in at night with no manifests. The Harbour Master wants to talk, and he's scared.
 - [ ] S2 Ep4 **Owner of the Bag.** The Gems & Gold robbers from Ep1 resurface: they were hired to steal the notebook, not jewels. By whom?
 - [ ] S2 Ep5 **D.K.** The Port Authority initials belong to someone Dex knows. Too well.
