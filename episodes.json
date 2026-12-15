@@ -4,7 +4,8 @@
  "playlists": {
   "story": "PLAEq3Z_oyGf4",
   "rules": "PLBqS_27-QVmc",
-  "nights": "PLP1YSMKjFtgQ"
+  "nights": "PLP1YSMKjFtgQ",
+  "story_s2": null
  },
  "rotation": [
   "rules",
@@ -358,8 +359,8 @@
     "ghost story",
     "shorts"
    ],
-   "youtube_id": null,
-   "uploaded_at": null
+   "youtube_id": "dHMnRVKqPyU",
+   "uploaded_at": "2026-12-15 (vidIQ)"
   },
   {
    "series": "rules",
@@ -376,8 +377,8 @@
     "cartoon",
     "shorts"
    ],
-   "youtube_id": null,
-   "uploaded_at": null
+   "youtube_id": "aKf3fepIJDw",
+   "uploaded_at": "2026-12-15 (vidIQ)"
   },
   {
    "series": "story",
@@ -394,8 +395,8 @@
     "shorts",
     "season 2"
    ],
-   "youtube_id": null,
-   "uploaded_at": null
+   "youtube_id": "X8YJzUghbOg",
+   "uploaded_at": "2026-12-15 (vidIQ)"
   }
  ],
  "youtube_account": "208826",

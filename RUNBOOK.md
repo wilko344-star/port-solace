@@ -85,14 +85,22 @@ python3 ep_rN.py render
 ```
 Takes 3–5 minutes. Then pull 6 stills across the finished file with ffmpeg (`-ss` before `-i`) and look at them. Check the duration is roughly the narration plus padding, and the file is under 100 MB.
 
-## 6. Upload (Windsor.ai for Social Media)
-- Video URL: `https://raw.githubusercontent.com/wilko344-star/port-solace/main/videos/<file>.mp4`. Keep each video under 95 MB. The file must be committed and pushed first. Check the URL answers 200 with `curl -sI` before uploading.
-- Call `youtube_upload_video` with account `208826` (the Solace Files channel; never use 189526, that is Josh's personal channel), `made_for_kids: false`, `privacy_status: "public"`, and the title, description and tags from `episodes.json`. Title formats (under 100 characters): rules `Port Solace - Rule <N> - <Short title>`; nights `After Dark - <Title>`; story `Port Solace S2 Ep<N> <Title>`.
-- Every description: 1–2 sentence hook for this episode, then the series line, then "All characters, places and events are fictional.", then 4–5 hashtags starting with #shorts.
-- Add the video to its series playlist (`playlists` in `episodes.json`) with `add_video_to_playlist`. If that playlist id is null, skip it and note it in the log.
-- Write the returned video id and the date into `episodes.json`.
-- If the upload fails, retry once. If it fails again, leave `youtube_id` null so the next run retries, and record the error in `RUN_LOG.md`.
-- Windsor's free trial allows 1 YouTube upload a day (resets 8am UK). If it refuses for the daily limit, leave `youtube_id` null, log "daily limit, queued", and still finish and commit the new episode: later runs upload the queue oldest first.
+## 6. Upload (vidIQ first, Windsor.ai as fallback)
+Josh has given standing approval (15 Dec 2026) for every run to publish its finished episodes publicly without asking him. Never make a video private.
+- Video URL: `https://raw.githubusercontent.com/wilko344-star/port-solace/main/videos/<file>.mp4`. Keep each video under 95 MB. Commit and push first, then check the URL answers 200 with `curl -sI`.
+- **vidIQ (main route, free plan = 3 YouTube uploads a day, resets 8am UK):**
+  1. `vidiq_social_account_list` (platform YOUTUBE): use platformAccountId `UCke5mEhhPqJ4jbm9WRmPSIg` (Solace Files, @solacefiles00), only if canPublish is true.
+  2. `vidiq_video_upload` with `url` = the raw link and the title → uploadId.
+  3. `vidiq_social_post_draft_create`: media `[{type: video, id: uploadId}]`, text = description, one YOUTUBE destination with title, `privacyStatus: "public"`, `categoryId: 1`, tags from `episodes.json`.
+  4. `vidiq_social_post_publish` with the postId and revision. Skip the paid polish offers (captions are already burnt in).
+  5. Poll `vidiq_social_post_status` until completed; `platformPostId` is the YouTube id. If vidIQ says the daily limit is used, try Windsor below.
+- **Windsor.ai (fallback, trial = 1 upload a day):** `youtube_upload_video` with account `208826` (Solace Files; never 189526, Josh's personal channel), `made_for_kids: false`, `privacy_status: "public"`, title/description/tags from `episodes.json`.
+- Title formats (under 100 characters): rules `Port Solace - Rule <N> - <Short title>`; nights `After Dark - <Title>`; story `Port Solace S2 Ep<N> <Title>`.
+- Videos uploaded through vidIQ can't be marked "made for kids" there; the channel default is not-for-kids. After upload, if Windsor is available, call `youtube_update_video_details` (account 208826) with `made_for_kids: false` to be sure.
+- Add the video to its series playlist with Windsor `youtube_add_video_to_playlist` (account 208826): rules `PLBqS_27-QVmc`, nights `PLP1YSMKjFtgQ`, story: the `story_s2` playlist in `episodes.json` if set, otherwise skip and log it. (Tested and working 15 Dec 2026.)
+- Record the YouTube id and date in `episodes.json`.
+- If an upload fails, retry once. If it fails again, leave `youtube_id` null so the next run retries, and log the error in `RUN_LOG.md`.
+- If both routes are at their daily limit, leave `youtube_id` null, log "daily limit, queued", and still finish and commit the new episode: later runs upload the queue oldest first.
 
 ## 7. Save everything back to the repo
 Copy `ep_rN.py`, `scripts_rN.json`, `vo_rN_durations.json` into `episodes/`, the `vo_rN_*.wav` files into `episodes/audio/`, and the video into `videos/rule-NN-<slug>.mp4`. Add the new entry to `episodes.json` (with `series`, `number`, `file`, `title`, `description`, `tags`, `youtube_id`, `uploaded_at`). Add one line to `RUN_LOG.md`: `date | series | number | title | YouTube id or error`. Commit and push.
@@ -101,4 +109,4 @@ Copy `ep_rN.py`, `scripts_rN.json`, `vo_rN_durations.json` into `episodes/`, the
 - Never delete or edit videos already on the channel, and never touch comments.
 - At most one new episode made per run (plus backlog uploads).
 - If something is badly broken (render keeps failing, the upload is refused), log it in `RUN_LOG.md`, push, and stop. Don't upload a broken video.
-- The Windsor.ai account is on a trial. If its tools report the trial or subscription has ended, log that clearly in `RUN_LOG.md` and stop.
+- The Windsor.ai account is on a trial. If its tools report the trial has ended, log it and carry on with vidIQ only.
