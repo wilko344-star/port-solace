@@ -92,12 +92,13 @@ Takes 3–5 minutes. Then pull 6 stills across the finished file with ffmpeg (`-
 - Add the video to its series playlist (`playlists` in `episodes.json`) with `add_video_to_playlist`. If that playlist id is null, skip it and note it in the log.
 - Write the returned video id and the date into `episodes.json`.
 - If the upload fails, retry once. If it fails again, leave `youtube_id` null so the next run retries, and record the error in `RUN_LOG.md`.
+- Windsor's free trial allows 1 YouTube upload a day (resets 8am UK). If it refuses for the daily limit, leave `youtube_id` null, log "daily limit, queued", and still finish and commit the new episode: later runs upload the queue oldest first.
 
 ## 7. Save everything back to the repo
 Copy `ep_rN.py`, `scripts_rN.json`, `vo_rN_durations.json` into `episodes/`, the `vo_rN_*.wav` files into `episodes/audio/`, and the video into `videos/rule-NN-<slug>.mp4`. Add the new entry to `episodes.json` (with `series`, `number`, `file`, `title`, `description`, `tags`, `youtube_id`, `uploaded_at`). Add one line to `RUN_LOG.md`: `date | series | number | title | YouTube id or error`. Commit and push.
 
 ## Guard rails
 - Never delete or edit videos already on the channel, and never touch comments.
-- One new public video per run, at most.
+- At most one new episode made per run (plus backlog uploads).
 - If something is badly broken (render keeps failing, the upload is refused), log it in `RUN_LOG.md`, push, and stop. Don't upload a broken video.
 - The Windsor.ai account is on a trial. If its tools report the trial or subscription has ended, log that clearly in `RUN_LOG.md` and stop.
