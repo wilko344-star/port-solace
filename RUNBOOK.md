@@ -96,7 +96,7 @@ Josh has given standing approval (15 Dec 2026) for every run to publish its fini
   5. Poll `vidiq_social_post_status` until completed; `platformPostId` is the YouTube id. If vidIQ says the daily limit is used, try Windsor below.
 - **Windsor.ai (fallback, trial = 1 upload a day):** `youtube_upload_video` with account `208826` (Solace Files; never 189526, Josh's personal channel), `made_for_kids: false`, `privacy_status: "public"`, title/description/tags from `episodes.json`.
 - Title formats (under 100 characters): rules `Port Solace - Rule <N> - <Short title>`; nights `After Dark - <Title>`; story `Port Solace S2 Ep<N> <Title>`.
-- Videos uploaded through vidIQ can't be marked "made for kids" there; the channel default is not-for-kids. After upload, if Windsor is available, call `youtube_update_video_details` (account 208826) with `made_for_kids: false` to be sure.
+- vidIQ has no "made for kids" setting; the channel default (not made for kids) applies. Do not change it.
 - Add the video to its series playlist with Windsor `youtube_add_video_to_playlist` (account 208826): rules `PLBqS_27-QVmc`, nights `PLP1YSMKjFtgQ`, story: the `story_s2` playlist in `episodes.json` if set, otherwise skip and log it. (Tested and working 15 Dec 2026.)
 - Record the YouTube id and date in `episodes.json`.
 - If an upload fails, retry once. If it fails again, leave `youtube_id` null so the next run retries, and log the error in `RUN_LOG.md`.
