@@ -6,3 +6,6 @@
 2026-12-15 | nights | - | The Second Bell | dHMnRVKqPyU (vidIQ)
 2026-12-15 | rules | 11 | The Pier | aKf3fepIJDw (vidIQ)
 2026-12-15 | story | S2E2 | Acquitted | X8YJzUghbOg (vidIQ)
+2026-12-16 | story | S2E3 | The Harbour Master | TTi3uYtN-7E (vidIQ, manual run)
+2026-12-16 | rules | 12 | The Last Chip | b_w2liHZho0 (vidIQ, manual run)
+2026-12-16 | nights | - | Room 9 | l6KeoC9-_dc (vidIQ, manual run). vidIQ 3/3 used today; Windsor slot left for the 12:35 run.
