@@ -14,6 +14,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Snowman: nobody in Port Solace builds snowmen, because one is already standing at the end of Pier Road every winter, a little closer each year.
 
 ## Used
+- S2 Ep4 Owner of the Bag
 - After Dark: Room 9
 - Rule #12 Never finish the last chip (Kevin the dragon, Uncle Barry)
 - S2 Ep3 The Harbour Master

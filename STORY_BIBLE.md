@@ -27,6 +27,9 @@ Port Solace is a neon, rain-soaked coastal city where everyone important is on t
 
 ## Season 2 so far
 1. **Homecoming.** Three months later Nova and Dex live in a caravan by the sea, 200 miles away. A postcard with no stamp: a photo of their car outside the caravan taken yesterday, and "You still have something of mine.", the same words as the 3:02am text. Dex: "We gave everything to the Herald." Nova: "Not everything." She kept one page: PAYROLL — Q4 (names not yet shown). They drive back to Port Solace.
+2. **Acquitted.** Judge Okafor (named on the Q4 page, 50k) clears Holloway of forty counts in one morning; the evidence has gone missing. On the court steps he looks straight at Nova and Dex and mouths "Welcome home." (The episode calls him "Mayor Holloway".)
+3. **The Harbour Master.** Ships with no lights, no name, no manifest. The Harbour Master (Q4 page, 30k) wants out: "I've seen what's in the containers." He'll bring the logbook to the old lighthouse at midnight tomorrow. A torch flashes three times from the ship and his lamp goes out.
+4. **Owner of the Bag.** He never comes to the lighthouse. The two Gems & Gold robbers do (amber rim, one purple beanie, one blue). Holloway was already inside the shop that night; they were never tried, just locked in a shipping container for three months until the Harbour Master let them out. The next night "they came for him" (his fate and the logbook are still open). They were hired by envelope: "Leave the jewels. Leave the cash. Bring me the notebook. It was mine first." It was written on the back of a pawn ticket from Dex's own shop (Calloway Pawn & Loan, Ticket No. 0001) and signed "D.K." Dex, hands shaking: "I know this handwriting."
 
 ## Loose threads for Season 2
 - Holloway and Vance are exposed but not necessarily finished. Who survives a front page in a city like this?
@@ -39,8 +42,8 @@ Port Solace is a neon, rain-soaked coastal city where everyone important is on t
 - [x] S2 Ep1 **Homecoming.** Three months later. A postcard reaches them out of town: a photo of NR 0214, "You still have something of mine." Same words as the 3:02 text. They drive back to Port Solace.
 - [x] S2 Ep2 **Acquitted.** Judge Okafor clears Holloway of everything in one morning. He walks out smiling and looks straight at the camera.
 - [x] S2 Ep3 **The Harbour Master.** Ships coming in at night with no manifests. The Harbour Master wants to talk, and he's scared.
-- [ ] S2 Ep4 **Owner of the Bag.** The Gems & Gold robbers from Ep1 resurface: they were hired to steal the notebook, not jewels. By whom?
-- [ ] S2 Ep5 **D.K.** The Port Authority initials belong to someone Dex knows. Too well.
+- [x] S2 Ep4 **Owner of the Bag.** The Gems & Gold robbers from Ep1 resurface: they were hired to steal the notebook, not jewels. By whom?
+- [ ] S2 Ep5 **D.K.** The Port Authority initials belong to someone Dex knows. Too well. (Explain Ticket No. 0001, the first ticket the shop ever wrote, and why the notebook was D.K.'s first. D.K. probably also sent the 3:02 text and the postcard.)
 - [ ] S2 Ep6 **Doyle.** Sgt Doyle, the smallest name on the list (8k), offers to switch sides.
 - [ ] S2 Ep7 **Fifth Street.** Calloway Pawn & Loan burns down. Dex is inside, or is he?
 - [ ] S2 Ep8 **Second Book.** There was never one Black Book. Vance kept one; someone else kept the other.
