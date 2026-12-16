@@ -4,7 +4,6 @@ Unused ideas are taken from the top. Move an idea to "Used" when an episode is m
 Josh or his brother can add ideas here any time (one line each).
 
 ## Unused — Rules
-- Rule #12: Never finish the last chip in the chippy. The fryer is a dragon that guards the last chip.
 - Rule #13: Never build a sandcastle taller than the lighthouse. The Sandcastle Inspector is a giant bucket.
 - Rule #14: Never sneeze in the library. Mrs Hush, the librarian, is a cloud of shushing moths.
 - Rule #15: Never be late for the bus. The bus is a giant tortoise and it holds a grudge.
@@ -16,6 +15,8 @@ Josh or his brother can add ideas here any time (one line each).
 - The Snowman: nobody in Port Solace builds snowmen, because one is already standing at the end of Pier Road every winter, a little closer each year.
 
 ## Used
+- Rule #12 Never finish the last chip (Kevin the dragon, Uncle Barry)
+- S2 Ep3 The Harbour Master
 - Rule #11 Never laugh at the pier
 - After Dark: The Second Bell
 - (Rule #1 lighthouse became Solace Nights #1)
