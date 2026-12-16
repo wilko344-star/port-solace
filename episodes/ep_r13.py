@@ -218,7 +218,7 @@ def s01_bg(c):
     board(c, 90, 330, 800, 800, [("PORT SOLACE - RULE #13", 90, 54, (120, 34, 30)), ("SANDCASTLES", 240, 122, (25, 25, 28)), ("TALLER THAN", 385, 112, (25, 25, 28)), ("THE LIGHTHOUSE", 525, 112, (25, 25, 28)), ("ARE ILLEGAL", 690, 132, (196, 38, 34))])
     small_castle(c, 860, 1800, 200)
 def s02_dyn(c, t, T, st):
-    cut = VO["r13_02"] * .66
+    cut = VO["r13_02"] * .79
     if t < cut:
         inspector(c, 540, 1800, 1500, light=.1, clip=True, eyes="closed", badge=False)
         c.rectangle(0, 0, W, H); c.set_source_rgba(.08, .1, .16, .55); c.fill()
@@ -269,7 +269,7 @@ def mould(c, x, rim, h):
     for sg in (-1, 1): ell(c, x + sg * .15 * h, rim - .42 * h, .07 * h, .07 * h); c.set_source_rgb(1, 1, .96); c.fill(); ell(c, x + sg * .15 * h, rim - .38 * h, .035 * h, .035 * h); c.set_source_rgb(.05, .04, .05); c.fill()
     c.move_to(x - .08 * h, rim - .62 * h); c.line_to(x + .08 * h, rim - .62 * h); c.set_source_rgb(.12, .03, .03); c.set_line_width(.02 * h); c.stroke()
 def s05_dyn(c, t, T, st):
-    v = VO["r13_05"]; a, b, d = v * .25, v * .42, v * .62
+    v = VO["r13_05"]; a, b, d = v * .25, v * .42, v * .67
     if t < b:
         figure(c, 540, 1800, 760, **TOUR, eyes="up" if t > a * .5 else "happy", mouth="o" if t > a * .5 else "smile"); small_castle(c, 880, 1800, 300)
     else: sand_man(c, 540, 1800, 930, t)
@@ -290,8 +290,8 @@ def s06_dyn(c, t, T, st):
 def s07_dyn(c, t, T, st):
     figure(c, 330, 1830, 1080, **DEREK, eyes="happy", mouth="smile", armR=70)
     u = 1080 / 2.85; hy = 1830 - 2.85 * u
-    if t > VO["r13_07"] * .5:
-        p = ease((t - VO["r13_07"] * .5) / .5); y0 = hy + .5 * u
+    if t > VO["r13_07"] * .64:
+        p = ease((t - VO["r13_07"] * .64) / .5); y0 = hy + .5 * u
         c.move_to(330 - .3 * u, y0 - .06 * u); c.line_to(330 + .3 * u, y0 - .06 * u); c.curve_to(330 + .3 * u, y0 + .6 * u * p, 330 + .1 * u, y0 + 1.15 * u * p, 330, y0 + 1.3 * u * p); c.curve_to(330 - .1 * u, y0 + 1.15 * u * p, 330 - .3 * u, y0 + .6 * u * p, 330 - .3 * u, y0 - .06 * u); shaded(c, (226, 226, 224), 330 - .3 * u, 330 + .3 * u)
         c.move_to(330 - .06 * u, y0 + .02 * u); c.line_to(330 + .06 * u, y0 + .02 * u); c.set_source_rgb(.1, .08, .08); c.set_line_width(.03 * u); c.stroke()
         tag(c, "9 YEARS LATER", 270, 96)
@@ -299,10 +299,10 @@ def s07_dyn(c, t, T, st):
     rrect(c, x - 95, 1090, 190, 34, 12); c.set_source_rgb(*col((80, 58, 34))); c.fill(); c.rectangle(x - 80, 1160, 160, 100); c.set_source_rgba(.4, .28, .14, .5); c.set_line_width(6); c.stroke()
 def s08_dyn(c, t, T, st):
     p = ease((t - .5) / .5); gy = 1780
-    figure(c, 400, 1830, 1150, **MAG, glasses=True, eyes="narrow", mouth="shout" if t > T * .72 else "line", brows="angry", armR=48)
+    figure(c, 400, 1830, 1150, **MAG, glasses=True, eyes="narrow", mouth="shout" if t > T * .86 else "line", brows="angry", armR=48)
     flag(c, 770, gy - 300 * (1 - p), 480, t)
     ell(c, 770, gy + 6, 100, 24); shaded(c, SAND, 670, 870, .9)
-    if t > T * .72: bubble(c, 640, 330, "DONE.", 170, tail=(-1, 1))
+    if t > T * .86: bubble(c, 640, 330, "DONE.", 170, tail=(-1, 1))
 def s09_dyn(c, t, T, st): dad(c, 420, 1860 - 4 * abs(math.sin(t * 3)), 1200, hanky=False, eyes="open" if (t % 2) > .12 else "closed", mouth="smile", brows="raised")
 def s10_bg(c):
     vgrad(c, 0, 1350, (190, 198, 200), (160, 168, 170)); c.rectangle(0, 1350, W, 570); shaded(c, (96, 100, 108), 0, W, .8, edge=False)
@@ -318,7 +318,7 @@ def s10_dyn(c, t, T, st):
     for k in range(7): c.rectangle(90, 1500 - k * 22, 220, 20); shaded(c, (240, 240, 234), 90, 310)
     rrect(c, 720, 1430, 210, 90, 14); shaded(c, (60, 64, 72), 720, 930); c.rectangle(740, 1445, 170, 34); c.set_source_rgb(*col((160, 220, 160))); c.fill()
 def s11_dyn(c, t, T, st):
-    cut = VO["r13_11"] * .42
+    cut = VO["r13_11"] * .5
     for k, x in enumerate((150, 930)):
         figure(c, x, 1840, 560, coat=[(90, 160, 180), (200, 110, 160)][k], pants=(70, 80, 110), hood=False, hair=[(60, 40, 30), (30, 26, 26)][k], eyes="wide" if t > cut else "happy", mouth="frown" if t > cut else "grin", brows="worried" if t > cut else None, armR=20 if k else 60, armL=60 if k else 20)
     if t < cut:
@@ -327,14 +327,14 @@ def s11_dyn(c, t, T, st):
         sh = 6 * math.sin(t * 34); dad(c, 540 + sh, 1840, 1150, eyes="wide", mouth="grin", brows="angry", armR=158, armL=40)
         hx, hy = hand_pos(540 + sh, 1840, 1150, 158); spade(c, hx, hy - 20, 330, .15)
 def s12_dyn(c, t, T, st):
-    late = t > VO["r13_12"] * .6
+    late = t > VO["r13_12"] * .81
     dad(c, 300, 1840, 1150, eyes="narrow" if late else "open", mouth="grin" if late else "smile", brows="angry" if late else None)
     daisy(c, 760, 1840, 800, eyes="happy", mouth="grin", armR=30)
     hx, hy = hand_pos(760, 1840, 800, 30); spade(c, hx, hy, 150, .3)
     if late: bubble(c, 600, 420, "JUST A SMALL ONE.", 92, tail=(1, 1))
 def s13_bg(c): beach(c, hz=1150, sand_y=1450, lh=420, lhx=960)
 def s13_dyn(c, t, T, st):
-    late = t > VO["r13_13"] * .47
+    late = t > VO["r13_13"] * .56
     if not late:
         castle(c, 500, 1640, 900, t, level=2); p = ease((t - .7) / .8)
         c.move_to(440, 1640); c.line_to(560, 1640); c.line_to(560 + 40 * p, 1640 - 130 * (1 - p) + 110 * p); c.line_to(440 - 40 * p, 1640 - 130 * (1 - p) + 110 * p); c.close_path(); shaded(c, (134, 92, 56), 400, 600)
@@ -378,7 +378,7 @@ def s16_dyn(c, t, T, st):
         elif k == 2: daisy(c, x, 1890, 190, eyes="wide", mouth="tight")
         else: figure(c, x, 1890, 250, coat=(90, 60, 110) if k == 0 else (60, 100, 120), hood=False, hair=(60, 50, 40), eyes="wide", mouth="tight")
 def s17_dyn(c, t, T, st):
-    cut = VO["r13_17"] * .5; cry = ease((t - cut) / .5)
+    cut = VO["r13_17"] * .66; cry = ease((t - cut) / .5)
     inspector(c, 540 + 5 * cry * math.sin(t * 22), 2350, 2350, eyes="open" if cry < .5 else "closed", mouth="line" if cry < .3 else "wobble", brows="worried", tears=cry, t=t, clip=False, look=(0, .3))
     q = t - .5
     if q < 1.6: clipboard(c, 230 - 60 * max(0, q), 1250 + 900 * max(0, q) ** 2, 330, ang=-.1 - 1.2 * max(0, q))
@@ -439,9 +439,9 @@ S = {
 }
 V = lambda k, f: VO[f"r13_{k}"] * f
 SOUND = {"rain_default": 0.15, "waves_default": 0.8, "drone": 0.2, "rain": {**{f"r13_{k}": 0 for k in ("09", "10", "15", "16", "17", "19")}, "r13_14": 0.6, "r13_21": 0.5}, "waves": {"r13_09": 0, "r13_10": 0},
-         "hits": [("r13_02", V("02", .66), 220, .35, 2, "boing"), ("r13_03", V("03", .6), 660, .15, 4, "bell"), ("r13_04", .3, 45, .4, 3, "thud"), ("r13_04", 1.35, 45, .4, 3, "thud"), ("r13_04", 2.4, 45, .4, 3, "thud"),
-                  ("r13_05", V("05", .25), 0, .4, 0, "whoosh"), ("r13_05", V("05", .42), 45, .6, 2.5, "thud"), ("r13_05", V("05", .62), 260, .35, 2, "boing"), ("r13_08", .95, 90, .4, 4, "thud"),
-                  ("r13_11", V("11", .42), 0, .4, 0, "whoosh"), ("r13_13", .1, 880, .15, 4, "bell"), ("r13_13", V("13", .47), 880, .15, 4, "bell"), ("r13_14", .7, 32, .7, 1.2, "thud"), ("r13_14", 2.0, 32, .6, 1.2, "thud"),
+         "hits": [("r13_02", V("02", .79), 220, .35, 2, "boing"), ("r13_03", V("03", .6), 660, .15, 4, "bell"), ("r13_04", .3, 45, .4, 3, "thud"), ("r13_04", 1.35, 45, .4, 3, "thud"), ("r13_04", 2.4, 45, .4, 3, "thud"),
+                  ("r13_05", V("05", .25), 0, .4, 0, "whoosh"), ("r13_05", V("05", .42), 45, .6, 2.5, "thud"), ("r13_05", V("05", .67), 260, .35, 2, "boing"), ("r13_08", .95, 90, .4, 4, "thud"),
+                  ("r13_11", V("11", .5), 0, .4, 0, "whoosh"), ("r13_13", .1, 880, .15, 4, "bell"), ("r13_13", V("13", .56), 880, .15, 4, "bell"), ("r13_14", .7, 32, .7, 1.2, "thud"), ("r13_14", 2.0, 32, .6, 1.2, "thud"),
                   ("r13_15", .1, 38, .7, 2, "thud"), ("r13_15", .8, 38, .8, 2, "thud"), ("r13_15", 1.5, 38, .9, 2, "thud"), ("r13_17", 1.2, 110, .4, 5, "thud"), ("r13_19", V("19", .9), 784, .2, 2, "bell"), ("r13_19", V("19", .9) + .18, 988, .2, 2, "bell"),
                   ("r13_20", V("20", .66), 180, .3, 2, "boing"), ("r13_21", 0.0, 40, .4, 2.5, "thud")]}
 CAPS = CAP.build(EPN, "scripts_r13.json", RED); CAPS.pop("r13_21")
