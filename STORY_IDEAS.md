@@ -8,11 +8,11 @@ Josh or his brother can add ideas here any time (one line each).
 - Rule #15: Never be late for the bus. The bus is a giant tortoise and it holds a grudge.
 
 ## Unused — Solace Nights
-- The Low Tide Walk: once a year the tide goes out so far you can walk to the old village under the bay. Someone always walks back who didn't walk out.
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone.
 - The Snowman: nobody in Port Solace builds snowmen, because one is already standing at the end of Pier Road every winter, a little closer each year.
 
 ## Used
+- After Dark: The Low Tide Walk (41 walk out, 42 come back; the narrator is the 42nd)
 - Rule #13 Never build a sandcastle taller than the lighthouse (the Sandcastle Inspector, Dad and Daisy)
 - S2 Ep4 Owner of the Bag
 - After Dark: Room 9
