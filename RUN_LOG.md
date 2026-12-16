@@ -9,3 +9,4 @@
 2026-12-16 | story | S2E3 | The Harbour Master | TTi3uYtN-7E (vidIQ, manual run)
 2026-12-16 | rules | 12 | The Last Chip | b_w2liHZho0 (vidIQ, manual run)
 2026-12-16 | nights | - | Room 9 | l6KeoC9-_dc (vidIQ, manual run). vidIQ 3/3 used today; Windsor slot left for the 12:35 run.
+2026-12-16 | story | S2E4 | Owner of the Bag | PZCeHDQsbjc (Windsor; vidIQ 3/3 used). Not added to a playlist: story_s2 is null. Unused vidIQ draft bce643f2 is the same video: never publish it. No backlog (The Lighthouse has no video file in the repo).
