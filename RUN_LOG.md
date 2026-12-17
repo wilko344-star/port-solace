@@ -14,3 +14,4 @@
 2026-12-16 | nights | - | The Low Tide Walk | daily limit, queued (evening run; vidIQ 3/3 and Windsor 1/1 both refused, reset 2026-12-17 08:00 UTC). No vidIQ draft exists for this one: upload it normally. Rule 13 was retried on both routes this run and is still queued, NOT posted: publish it first (draft f7d07091 above), then this one. Both have been checked. Next series in the rotation: story (S2 Ep5).
 2026-12-17 | rules | 13 | The Sandcastle | lUdfPECgRzI (vidIQ, manual run; LIVE, do not upload again)
 2026-12-17 | nights | - | The Low Tide Walk | 7rDEszuuUp4 (vidIQ, manual run; LIVE, do not upload again)
+2026-12-17 | story | S2E5 | D.K. | MTnpOtbHF6U (vidIQ, 12:35 run; LIVE, do not upload again). Not added to a playlist: story_s2 is null. vidIQ 3/3 used, resets 2026-12-18 08:00 UTC; Windsor not used by this run. No backlog (The Lighthouse has no video file in the repo). Next series in the rotation: rules (Rule 14).
