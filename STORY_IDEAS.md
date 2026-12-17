@@ -12,6 +12,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Snowman: nobody in Port Solace builds snowmen, because one is already standing at the end of Pier Road every winter, a little closer each year.
 
 ## Used
+- S2 Ep5 D.K. (Delia Kane, Dex's mother)
 - After Dark: The Low Tide Walk (41 walk out, 42 come back; the narrator is the 42nd)
 - Rule #13 Never build a sandcastle taller than the lighthouse (the Sandcastle Inspector, Dad and Daisy)
 - S2 Ep4 Owner of the Bag
