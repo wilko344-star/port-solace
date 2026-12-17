@@ -15,3 +15,4 @@
 2026-12-17 | rules | 13 | The Sandcastle | lUdfPECgRzI (vidIQ, manual run; LIVE, do not upload again)
 2026-12-17 | nights | - | The Low Tide Walk | 7rDEszuuUp4 (vidIQ, manual run; LIVE, do not upload again)
 2026-12-17 | story | S2E5 | D.K. | MTnpOtbHF6U (vidIQ, 12:35 run; LIVE, do not upload again). Not added to a playlist: story_s2 is null. vidIQ 3/3 used, resets 2026-12-18 08:00 UTC; Windsor not used by this run. No backlog (The Lighthouse has no video file in the repo). Next series in the rotation: rules (Rule 14).
+2026-12-17 | rules | 14 | The Library | 7xevNy0c4ZU (Windsor; vidIQ 3/3 used; LIVE, do not upload again). Added to the rules playlist. Unused vidIQ draft 5db0e9a2-7832-4b04-8766-b6db0f541e7e is the same video: never publish it. Windsor 1/1 used today. No backlog (The Lighthouse has no video file in the repo). Next series in the rotation: nights.
