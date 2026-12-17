@@ -7,10 +7,10 @@ Josh or his brother can add ideas here any time (one line each).
 - Rule #15: Never be late for the bus. The bus is a giant tortoise and it holds a grudge.
 
 ## Unused — Solace Nights
-- The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone.
-- The Snowman: nobody in Port Solace builds snowmen, because one is already standing at the end of Pier Road every winter, a little closer each year.
+- The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- After Dark: The Snowman (one house closer every winter, Mr Pell's red scarf, two lumps of coal on the pillow)
 - Rule #14 Never sneeze in the library (Mrs Hush the nine thousand moths, Nan and her cardigan)
 - S2 Ep5 D.K. (Delia Kane, Dex's mother)
 - After Dark: The Low Tide Walk (41 walk out, 42 come back; the narrator is the 42nd)
