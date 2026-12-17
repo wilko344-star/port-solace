@@ -4,7 +4,6 @@ Unused ideas are taken from the top. Move an idea to "Used" when an episode is m
 Josh or his brother can add ideas here any time (one line each).
 
 ## Unused — Rules
-- Rule #14: Never sneeze in the library. Mrs Hush, the librarian, is a cloud of shushing moths.
 - Rule #15: Never be late for the bus. The bus is a giant tortoise and it holds a grudge.
 
 ## Unused — Solace Nights
@@ -12,6 +11,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Snowman: nobody in Port Solace builds snowmen, because one is already standing at the end of Pier Road every winter, a little closer each year.
 
 ## Used
+- Rule #14 Never sneeze in the library (Mrs Hush the nine thousand moths, Nan and her cardigan)
 - S2 Ep5 D.K. (Delia Kane, Dex's mother)
 - After Dark: The Low Tide Walk (41 walk out, 42 come back; the narrator is the 42nd)
 - Rule #13 Never build a sandcastle taller than the lighthouse (the Sandcastle Inspector, Dad and Daisy)
