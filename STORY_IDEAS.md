@@ -4,12 +4,12 @@ Unused ideas are taken from the top. Move an idea to "Used" when an episode is m
 Josh or his brother can add ideas here any time (one line each).
 
 ## Unused — Rules
-- Rule #15: Never be late for the bus. The bus is a giant tortoise and it holds a grudge.
 
 ## Unused — Solace Nights
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- Rule #15 Never be late for the bus (Gerald the tortoise bus, Grandad Stan and the lettuce)
 - After Dark: The Snowman (one house closer every winter, Mr Pell's red scarf, two lumps of coal on the pillow)
 - Rule #14 Never sneeze in the library (Mrs Hush the nine thousand moths, Nan and her cardigan)
 - S2 Ep5 D.K. (Delia Kane, Dex's mother)
