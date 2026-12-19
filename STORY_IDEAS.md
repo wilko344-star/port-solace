@@ -9,6 +9,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- After Dark: The Advent Calendar (a door opens by itself every night; each painting one step closer; door 24 is me asleep, and the painter)
 - Rule #16 Never peek at your Christmas presents (Norman the owl, Daisy and the wet sock)
 - After Dark: Motion Detected (door camera, bare footprints in the frost, the last picture is the back of my head)
 - Rule #15 Never be late for the bus (Gerald the tortoise bus, Grandad Stan and the lettuce)

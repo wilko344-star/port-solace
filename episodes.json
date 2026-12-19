@@ -676,9 +676,11 @@
    ],
    "youtube_id": "8cBvEuVps3g",
    "uploaded_at": "2026-12-19 (vidIQ)"
-  }
- ],
- "youtube_account": "208826",
- "channel": "Solace Files",
- "playlists_note": "IDs as Windsor reports them; they look shorter than usual YouTube playlist ids. If add_video_to_playlist rejects one, log it and ask Josh for the playlist link."
-}
+  },
+  {
+   "series": "nights",
+   "number": null,
+   "id": "n12",
+   "file": "videos/nights-the-advent-calendar.mp4",
+   "title": "After Dark - The Advent Calendar",
+   "description": 
