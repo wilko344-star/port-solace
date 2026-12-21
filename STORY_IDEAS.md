@@ -10,6 +10,7 @@ Josh or his brother can add ideas here any time (one line each).
 
 ## Used
 - Solace Nights: The Carol Singers (invented, 2026-12-20)
+- Rule #18 Never switch on your Christmas lights before Christmas Eve (Bernard the glow-worm, Mum and the 40,000 lights)
 - Rule #17 Never pull a Christmas cracker (Gloria the walrus, Auntie Jean, the paper hat and the terrible joke)
 - After Dark: The Advent Calendar (a door opens by itself every night; each painting one step closer; door 24 is me asleep, and the painter)
 - Rule #16 Never peek at your Christmas presents (Norman the owl, Daisy and the wet sock)
