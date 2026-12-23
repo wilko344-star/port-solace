@@ -9,6 +9,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- Solace Nights: The Fifth Stocking (invented, 2026-12-23)
 - Rule #20 Never leave your sprouts (invented, 2026-12-23: Gordon the goat the size of the church, Uncle Barry hides his sprouts, Gordon hates them too)
 - After Dark: The Last Delivery (invented, 2026-12-22: last parcel for 13 Gull Lane, which burned down; it signs my name; out for delivery: you)
 - Rule #19 Never wrap a present badly (invented, 2026-12-22: Doreen the spider the size of the bandstand, Grandad's newspaper, Nan's bike)
