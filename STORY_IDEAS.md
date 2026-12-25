@@ -9,6 +9,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- After Dark: The Light-Up Man (invented, 2026-12-25: neighbours away; a light-up reindeer, then a light-up man facing my window, not plugged in; closer every hour; street lamp goes out; my bedroom glows white from behind me)
 - After Dark: The Snow Globe (invented, 2026-12-24: a globe of Port Solace with my window lit; shake it and it snows here; a tiny me in the window holding a globe; the house tips; no sky, curved glass, one huge pale eye; it shakes us again)
 - Rule #21 Never stay up on Christmas Eve (invented, 2026-12-24: Mabel the dormouse the size of the lighthouse tucks in your whole house; Dad, the trampoline and the canoe instructions; Mabel can't sleep either and builds everyone's presents)
 - Solace Nights: The Fifth Stocking (invented, 2026-12-23)
