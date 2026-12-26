@@ -1156,9 +1156,11 @@
    ],
    "youtube_id": "hPq4njA2s50",
    "uploaded_at": "2026-12-26 (vidIQ)"
-  }
- ],
- "youtube_account": "208826",
- "channel": "Solace Files",
- "playlists_note": "IDs as Windsor reports them; they look shorter than usual YouTube playlist ids. If add_video_to_playlist rejects one, log it and ask Josh for the playlist link."
-}
+  },
+  {
+   "series": "nights",
+   "number": null,
+   "id": "n19",
+   "file": "videos/nights-the-smart-speaker.mp4",
+   "title": "After Dark - The Smart Speaker",
+   "description": 
