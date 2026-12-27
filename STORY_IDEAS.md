@@ -9,6 +9,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- Rule #24 Never ask what day it is between Christmas and New Year (invented, 2026-12-27: Clive the cuckoo the size of the town hall clock shouts the date every fifteen minutes; Daisy asks; Clive doesn't know either, he's been in the clock eating chocolate coins; now he shouts 'Nobody knows!' and everyone has another mince pie)
 - After Dark: The Smart Speaker (invented, 2026-12-26: Mum's Christmas speaker hears two people, one in the bed, one in the wardrobe; "Hello, love" in Mum's voice)
 - Rule #23 Never swim in the sea on Boxing Day (invented, 2026-12-26: Harold the heron the size of the harbour crane pegs swimmers on his washing line to dry until March; Auntie Jean's light-up jumper; best view in Port Solace, a queue down the prom, Harold sells tea)
 - After Dark: The Light-Up Man (invented, 2026-12-25: neighbours away; a light-up reindeer, then a light-up man facing my window, not plugged in; closer every hour; street lamp goes out; my bedroom glows white from behind me)
