@@ -9,6 +9,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- Rule #25 Never make a New Year's resolution (invented, 2026-12-28: Wendy the whale the size of the bay swallows you until you break it; the Mayor and the cheese sandwich; Uncle Barry gives up chips at midnight, eats one inside Wendy a minute later, gets sneezed out of the blowhole; now he gives up chips at midnight and starts again at one minute past, and Wendy gets the rest)
 - After Dark: Lost Property (invented, 2026-12-27: night porter in the ferry terminal lost property office; boxes of my own things tagged found tomorrow, under the pier; claim ticket 103; the tag is on my wrist; 'I've come to collect')
 - Rule #24 Never ask what day it is between Christmas and New Year (invented, 2026-12-27: Clive the cuckoo the size of the town hall clock shouts the date every fifteen minutes; Daisy asks; Clive doesn't know either, he's been in the clock eating chocolate coins; now he shouts 'Nobody knows!' and everyone has another mince pie)
 - After Dark: The Smart Speaker (invented, 2026-12-26: Mum's Christmas speaker hears two people, one in the bed, one in the wardrobe; "Hello, love" in Mum's voice)
