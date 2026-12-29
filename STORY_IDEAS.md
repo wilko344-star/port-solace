@@ -9,6 +9,7 @@ Josh or his brother can add ideas here any time (one line each).
 - The Last Bus: the 11:52 to the harbour stopped running in 1987. It still stops for anyone who waits alone. (Check it is not too close to "The Causeway Stop" first.)
 
 ## Used
+- Rule #26 Never fall asleep before midnight on New Year's Eve (invented, 2026-12-29: Trevor the cockerel the size of the lighthouse crows in your ear, then you lead the countdown alone in a sparkly hat; Grandad Stan nods off at 23:57; Trevor yawns instead, he's never been awake at midnight; asleep on our roof; Stan does the countdown from his armchair and now stays up to wake Trevor)
 - After Dark: The Sat Nav (invented, 2026-12-28: coast road at 2am, destination changes to 'Pick up: 1 passenger', two low lights in the mirror, 'You have arrived. Passenger on board.', eyes on the back seat)
 - Rule #25 Never make a New Year's resolution (invented, 2026-12-28: Wendy the whale the size of the bay swallows you until you break it; the Mayor and the cheese sandwich; Uncle Barry gives up chips at midnight, eats one inside Wendy a minute later, gets sneezed out of the blowhole; now he gives up chips at midnight and starts again at one minute past, and Wendy gets the rest)
 - After Dark: Lost Property (invented, 2026-12-27: night porter in the ferry terminal lost property office; boxes of my own things tagged found tomorrow, under the pier; claim ticket 103; the tag is on my wrist; 'I've come to collect')
